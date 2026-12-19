@@ -1,0 +1,81 @@
+Project artwork and credits
+
+The project covers combine original site imagery with portfolio typography. The admin cover is illustrative. The Alaska cover uses the centre’s own emblem over an illustrative coding photo. The gallery includes the original screenshots supplied by Altaf.
+
+asclepion.webp   https://asclepions.com/wp-content/themes/asclepion-aurora-v11/assets/aurora-hero.webp
+asclepion-logo.webp   https://asclepions.com/wp-content/uploads/2026/09/cropped-Asclepion-Finalised-Logo-with-name-scaled-3.png
+status.webp   https://images.unsplash.com/photo-1553873002-785d775854c9?auto=format&fit=crop&w=1250&q=85
+status-logo.webp   https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=crop/D43DUuCwQZIYmdIb/status-logo-eUcuBazdfSz2OnPf.png
+milan.webp   https://info.mssmedia.com/hubfs/OOH%20Advertising.jpg
+milan-logo.webp   https://milanads.com/milan logo.png
+numaish.webp   https://numaish2027.admorepromo.com/brochure-cover.jpg
+udaan.webp   https://images.unsplash.com/photo-1499815022134-5a333f5a299c?auto=format&fit=crop&w=1250&q=85
+admin.webp   https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=85
+excel.webp   https://excelgastroandgynaeclinic.com/assets/images/homepage/slider1.png
+joint.webp   https://drshekharsjointreplacement.com/img/banner1.png
+kunash.webp   https://kunashmedia.com/images/herobg.jfif
+lonavala.webp   https://kunashmedia.github.io/altaf/img/carousel-2.jpg
+admore.webp   https://admorepromo.com/img/about-2.jpg
+admore-logo.webp   https://admorepromo.com/img/logo.png
+alaska-logo.webp   https://objectstore.e2enetworks.net/digitalnexstep/alaskacomputercentre.co.in/website/logo/image_6b1d445a7840b.png
+alaska.webp   https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=85
+
+Studio avatar created from the portfolio owner’s portrait.
+Original photographs and artwork belong to their respective creators. Confirm image reuse permissions with each client before public release.
+
+html5   https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg
+css3   https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg
+javascript   https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg
+wordpress-round   https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/wordpress.svg
+bootstrap   https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg
+photoshop   https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg
+illustrator   https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-original.svg
+canva   https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg
+figma   https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg
+linkedin-black   https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/linkedin.svg
+github   https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg
+behance-black   https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/behance.svg
+instagram   https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/instagram.svg
+whatsapp   https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/whatsapp.svg
+plus-jakarta-sans   https://cdn.jsdelivr.net/fontsource/fonts/plus-jakarta-sans:vf@latest/latin-wght-normal.woff2
+space-grotesk   https://cdn.jsdelivr.net/fontsource/fonts/space-grotesk:vf@latest/latin-wght-normal.woff2
+meta   https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/meta.svg
+wix   https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/wix.svg
+
+
+Portfolio case studies and Numaish gallery
+plaza.webp   https://numaish2027.admorepromo.com/2.JPG
+herbs.webp   https://asclepions.com/wp-content/themes/asclepion-aurora-v11/assets/herbs.webp
+consultation.webp   https://asclepions.com/wp-content/themes/asclepion-aurora-v11/assets/hero.webp
+resort-lobby.webp   https://kunashmedia.github.io/altaf/img/carousel-1.jpg
+room.webp   https://kunashmedia.github.io/altaf/img/room-1.jpg
+room-blue.webp   https://kunashmedia.github.io/altaf/img/room-3.jpg
+led.webp   https://numaish2027.admorepromo.com/gallery/shared-led-advertising.webp
+balloon.webp   https://numaish2027.admorepromo.com/gallery/sky-balloon-advertising.webp
+barricade.webp   https://numaish2027.admorepromo.com/gallery/roadside-barricade-branding.webp
+standee.webp   https://numaish2027.admorepromo.com/gallery/dedicated-led-standee.webp
+walker.webp   https://numaish2027.admorepromo.com/gallery/look-walker-advertising.webp
+mascot.webp   https://numaish2027.admorepromo.com/gallery/character-walker-branding.webp
+pole.webp   https://numaish2027.admorepromo.com/gallery/pole-board-advertising.webp
+lollipop.webp   https://numaish2027.admorepromo.com/gallery/lollipop-board-advertising.webp
+
+Admore Promotions poster originals supplied by Altaf Shaikh
+brand-bridge.webp
+business-growth.webp
+growth-partner.webp
+web-development.webp
+print-signs.webp
+digital-launch.webp
+outdoor-branding.webp
+
+Illustrative service photography from Unsplash and a project gallery from Udaan Engineering
+coding.webp   https://images.unsplash.com/photo-1763568258320-c954a19683e3?auto=format&fit=crop&w=1150&q=85
+wireframes.webp   https://images.unsplash.com/photo-1576153192621-7a3be10b356e?auto=format&fit=crop&w=1150&q=85
+colours.webp   https://images.unsplash.com/photo-1581079289196-67865ea83118?auto=format&fit=crop&w=1150&q=85
+architectural.webp   https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,fit=crop/2jkxpaqTCKy28tJl/44-CDLnDGBEBp0jzahf.jpg
+metal-gate.webp   https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,fit=crop/2jkxpaqTCKy28tJl/63-lV0wyXjnc2Z2ggq1.jpg
+canopy.webp   https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,fit=crop/2jkxpaqTCKy28tJl/52-8Zkhe97F8dvkxZt7.jpg
+decorative.webp   https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1080,fit=crop/2jkxpaqTCKy28tJl/79-AUKF6s3QLCqO3fXj.jpg
+
+Studio edition
+The floating tool keys use custom 3D models with the icon artwork credited above. The platform, glass cube and sphere were also rendered for this portfolio. The fallback ribbon image uses the same mesh and lighting as the interactive WebGL 2 animation.

@@ -1,0 +1,1163 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#090911" />
+    <meta
+      name="description"
+      content="Explore Altaf Shaikh’s web development and graphic design portfolio in Hyderabad, including websites, poster designs, print campaigns and case studies."
+    />
+    <title>Altaf Shaikh — Senior Front-End Developer &amp; Graphic Designer</title>
+    <link rel="icon" href="assets/monogram.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="assets/fonts/plus-jakarta-sans.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="preload" href="assets/altaf-3d.webp" as="image" />
+    <script>
+      try {
+        if (localStorage.getItem('altaf-theme') === 'light')
+          document.documentElement.dataset.theme = 'light';
+        if (localStorage.getItem('portfolio-motion') === 'off')
+          document.documentElement.classList.add('paused');
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="long.css" />
+    <link rel="stylesheet" href="showcase.css" />
+    <link rel="stylesheet" href="studio.css" />
+    <script defer src="projects.js"></script>
+    <script defer src="portfolio.js"></script>
+    <script defer src="assistant.js"></script>
+    <script defer src="long.js"></script>
+    <script defer src="studio.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+      <symbol id="i-bio" viewBox="0 0 24 24">
+        <circle cx="12" cy="7.5" r="4" />
+        <path d="M4 21a8 7 0 0 1 16 0" />
+      </symbol>
+      <symbol id="i-display" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="14" rx="2" />
+        <path d="M8 21h8m-4-3v3" />
+      </symbol>
+      <symbol id="i-print" viewBox="0 0 24 24">
+        <path d="M5 5v16h12M8 3h13v15H8zM11 6h7v6h-7zM11 15h4" />
+      </symbol>
+      <symbol id="i-gallery" viewBox="0 0 24 24">
+        <path d="M8 4h8v16H8zM5 6 2 5v14l3-1zm14 0 3-1v14l-3-1Z" />
+      </symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="4.3" />
+        <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4M19 5l-1.4 1.4M5 19l1.4-1.4M19 19l-1.4-1.4" />
+      </symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24">
+        <path d="M20.8 14a9 9 0 0 1-10.9-11 9.2 9.2 0 1 0 10.9 11Z" />
+      </symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24">
+        <path d="M21 11.7a9 9 0 0 1-9.2 9c-1.6 0-2.9-.3-4.1-1L3 21l1.2-4.7A9.1 9.1 0 1 1 21 11.7Z" />
+        <path d="M8.2 12h.1m3.6 0h.1m3.6 0h.1" stroke-width="2.7" />
+      </symbol>
+      <symbol id="i-robot" viewBox="0 0 24 24">
+        <path d="M12 6V3m-1 0h2M2 12v3m20-3v3" />
+        <rect x="4" y="6.5" width="16" height="13" rx="4.5" />
+        <path d="M9 12v2m6-2v2" stroke-width="2.3" />
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" /></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" /></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24">
+        <path d="M20 10c0 5.4-8 12-8 12s-8-6.6-8-12a8 8 0 1 1 16 0Z" />
+        <circle cx="12" cy="10" r="2.7" />
+      </symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="7.2" height="7.2" rx="1.6" />
+        <rect x="13.8" y="3" width="7.2" height="7.2" rx="1.6" />
+        <rect x="3" y="13.8" width="7.2" height="7.2" rx="1.6" />
+        <rect x="13.8" y="13.8" width="7.2" height="7.2" rx="1.6" />
+      </symbol>
+      <symbol id="i-file" viewBox="0 0 24 24">
+        <path
+          d="M6.5 2.5H14l5 5v12a2 2 0 0 1-2 2H6.5a2 2 0 0 1-2-2v-15a2 2 0 0 1 2-2ZM14 3v5h5M8.5 12H15m-6.5 4H15"
+        />
+      </symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5m-3-14-4 18" /></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <circle cx="10" cy="10" r="7" />
+        <path d="m15.5 15.5 5.5 5.5" />
+      </symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" /></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24">
+        <rect x="8" y="8" width="13" height="13" rx="3" />
+        <path d="M16 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2" />
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24">
+        <rect x="2" y="5" width="20" height="14" rx="3" />
+        <path d="m3 7 9 6 9-6" />
+      </symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24">
+        <path
+          d="M5 3h3l2 5-2.3 2a14 14 0 0 0 6.3 6.3l2-2.3 5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z"
+        />
+      </symbol>
+      <symbol id="i-send" viewBox="0 0 24 24"><path d="m2 10 19-7-7 19-3.5-8.5Z M10.5 13.5 21 3" /></symbol>
+      <symbol id="i-motion" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M10 9v6m4-6v6" />
+      </symbol>
+      <symbol id="i-play" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="m10 8 6 4-6 4Z" />
+      </symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="m8 12 3 3 5-6" />
+      </symbol>
+      <symbol id="i-expand" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6M3 15v6h6M15 21h6v-6" /></symbol>
+    </svg>
+    <header id="header">
+      <div class="wrap bar">
+        <a class="brand" aria-label="Altaf Shaikh" href="#home-section"
+          ><img src="assets/monogram.svg" alt="" width="51" height="33" /><span>Altaf Shaikh</span></a
+        >
+        <nav id="menu" aria-label="Main">
+          <a href="#home-section" aria-current="location">Home</a>
+          <a href="#about-section">About</a>
+          <a href="#services-section">Services</a>
+          <a href="#campaign-section">Posters</a>
+          <a href="#project-section">Projects</a>
+          <div class="nav-more">
+            <button type="button" aria-expanded="false" aria-controls="extra-links" id="more-menu">
+              More<svg><use href="#i-chevron" /></svg>
+            </button>
+            <div id="extra-links">
+              <a href="#stories-section">Case studies</a>
+              <a href="#skills-section">Skills &amp; tools</a>
+              <a href="#experience-section">Experience</a>
+              <a href="#process-section">How I work</a>
+              <a href="#faq-section">FAQs</a>
+              <a href="#contact-section">Contact</a>
+            </div>
+          </div>
+        </nav>
+        <div class="tools">
+          <a class="talk" href="#contact-section"
+            ><svg><use href="#i-chat" /></svg>Let’s talk</a
+          >
+          <button id="theme" type="button" role="switch" aria-label="Dark mode" aria-checked="true">
+            <svg><use href="#i-sun" /></svg><svg><use href="#i-moon" /></svg>
+          </button>
+          <button
+            type="button"
+            id="hamburger"
+            class="iconbtn"
+            aria-label="Open menu"
+            aria-controls="menu"
+            aria-expanded="false"
+          >
+            <svg><use href="#i-menu" /></svg>
+          </button>
+        </div>
+      </div>
+      <span id="progress"></span>
+    </header>
+    <main id="main">
+      <section id="home-section" class="stage">
+        <div class="wrap hero">
+          <div class="intro">
+            <div class="hello"><span aria-hidden="true">👋</span> Hi, I’m</div>
+            <h1>Altaf <strong>Shaikh</strong><span>.</span></h1>
+            <p class="role">Senior Front-End Developer<br /><span>&amp; Graphic Designer</span></p>
+            <p class="blurb">
+              I turn ideas into responsive websites and brand campaigns for clinics, resorts and live
+              events.
+            </p>
+            <div class="actions">
+              <a href="#project-section" class="btn primary"
+                ><svg><use href="#i-grid" /></svg>View projects</a
+              >
+              <a class="btn secondary" href="#resume-section"
+                ><svg><use href="#i-file" /></svg>View résumé</a
+              >
+            </div>
+            <div class="socials">
+              <a
+                class="social"
+                href="https://www.linkedin.com/in/altaf-shaikh-26a926176/"
+                aria-label="LinkedIn"
+                title="LinkedIn"
+                ><img alt="" src="assets/icons/linkedin-black.svg"
+              /></a>
+              <a class="social" href="https://github.com/altaf-143" aria-label="GitHub" title="GitHub"
+                ><img alt="" src="assets/icons/github.svg"
+              /></a>
+              <a
+                class="social"
+                href="https://www.behance.net/shaikhaltaf123/"
+                aria-label="Behance"
+                title="Behance"
+                ><img alt="" src="assets/icons/behance-black.svg"
+              /></a>
+              <a
+                class="social"
+                href="https://www.instagram.com/shaikhaltaf66/"
+                aria-label="Instagram"
+                title="Instagram"
+                ><img alt="" src="assets/icons/instagram.svg"
+              /></a>
+              <span class="city"
+                ><svg><use href="#i-pin" /></svg>Hyderabad, India</span
+              >
+            </div>
+          </div>
+          <div class="exhibit" data-view="profile">
+            <div class="art" id="studio-scene">
+              <div class="universe" aria-hidden="true"><canvas id="orbits"></canvas></div>
+              <div class="horizon" aria-hidden="true"></div>
+              <div class="ribbon" aria-hidden="true">
+                <img src="assets/studio/loop.webp" alt="" width="1090" height="975" />
+                <canvas id="glass-loop"></canvas>
+              </div>
+              <div class="stage-floor" aria-hidden="true">
+                <img src="assets/studio/plinth.webp" alt="" width="1340" height="390" />
+              </div>
+              <div class="scene-object in-frame" data-subject="profile">
+                <div class="seated">
+                  <img
+                    src="assets/altaf-3d.webp"
+                    width="1254"
+                    height="1254"
+                    fetchpriority="high"
+                    alt="Altaf in a purple hoodie with his laptop"
+                  />
+                </div>
+                <div class="sculpt figma-key">
+                  <img src="assets/studio/figma.webp" width="410" height="410" alt="" />
+                </div>
+                <div class="sculpt code-key">
+                  <img src="assets/studio/code.webp" width="410" height="410" alt="" />
+                </div>
+                <div class="sculpt ps-key">
+                  <img src="assets/studio/photoshop.webp" width="410" height="410" alt="" />
+                </div>
+                <div class="sculpt js-key">
+                  <img src="assets/studio/javascript.webp" width="410" height="410" alt="" />
+                </div>
+              </div>
+              <div class="scene-object" data-subject="web" aria-hidden="true" inert>
+                <a
+                  class="computer"
+                  href="#resort-story"
+                  aria-label="Read the Kunash Resort website case study"
+                >
+                  <span class="laptop"
+                    ><span class="lid"
+                      ><img
+                        src="assets/projects/resort.webp"
+                        alt="Kunash Resort homepage"
+                        width="1200"
+                        height="678" /></span
+                    ><span class="keyboard"><i></i></span
+                  ></span>
+                  <span class="exhibit-label"
+                    ><svg><use href="#i-file" /></svg>Kunash Resort case study</span
+                  >
+                </a>
+              </div>
+              <div class="scene-object" data-subject="print" aria-hidden="true" inert>
+                <a class="sheets" href="#campaign-section" aria-label="Explore the poster gallery">
+                  <span class="prints"
+                    ><img src="assets/stories/web-development.webp" alt="" width="1080" height="1350" /><img
+                      src="assets/stories/growth-partner.webp"
+                      alt=""
+                      width="1080"
+                      height="1350" /><img
+                      src="assets/stories/digital-launch.webp"
+                      alt="Admore digital marketing poster"
+                      width="1080"
+                      height="1350"
+                  /></span>
+                  <span class="exhibit-label"
+                    ><svg><use href="#i-grid" /></svg>Explore all 15 posters</span
+                  >
+                </a>
+              </div>
+              <img class="orb orb-a" src="assets/studio/bead.webp" alt="" />
+              <img class="orb orb-b" src="assets/studio/bead.webp" alt="" />
+              <img class="orb orb-c" src="assets/studio/crystal.webp" alt="" />
+            </div>
+            <div class="view-choice" role="group" aria-label="Homepage display">
+              <button type="button" data-scene="profile" aria-pressed="true">
+                <svg><use href="#i-bio" /></svg>Profile
+              </button>
+              <button type="button" data-scene="web" aria-pressed="false">
+                <svg><use href="#i-display" /></svg>Website
+              </button>
+              <button type="button" data-scene="print" aria-pressed="false">
+                <svg><use href="#i-print" /></svg>Posters
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="belt" aria-label="Tools I use"><div class="belt-rail"></div></div>
+      <section id="about-section" class="tint" aria-labelledby="about-title">
+        <div class="wrap section">
+          <div class="profile-grid">
+            <div class="profile-intro">
+              <h2 id="about-title">About me<span>.</span></h2>
+              <p class="lead">I build websites and design the campaigns that bring people to them.</p>
+            </div>
+            <div class="portrait tilt">
+              <div class="photo">
+                <img
+                  class="portrait-image"
+                  src="assets/altaf-shaikh.webp"
+                  alt="Altaf Shaikh in a navy blazer and white shirt"
+                  width="960"
+                  height="1234"
+                  loading="lazy"
+                />
+                <div class="portrait-caption">
+                  <div>
+                    <strong>Altaf Shaikh</strong
+                    ><span
+                      ><svg aria-hidden="true"><use href="#i-pin" /></svg>Hyderabad, India</span
+                    >
+                  </div>
+                  <img src="assets/monogram.svg" alt="" width="59" height="36" />
+                </div>
+              </div>
+              <div class="profile-facts">
+                <div><b>3.5</b><span>Years of experience</span></div>
+                <div><b>30+</b><span>Projects completed</span></div>
+              </div>
+            </div>
+            <div class="profile-copy">
+              <p>
+                I’m Altaf Shaikh, a senior front-end developer and graphic designer at
+                <strong>Admore Promotions</strong> in Hyderabad. My work ranges from a clinic website that
+                helps people plan a first visit to a poster that has to catch someone’s eye across a busy
+                street.
+              </p>
+              <p>
+                I started at Kunash Media Solutions in Pune, designing banners and coding responsive
+                websites. At Tridhatri Infra, I worked on real estate landing pages and sales brochures.
+                Designing both for the same property taught me how much the format changes what people need
+                to see first.
+              </p>
+              <p>
+                Today I plan interfaces in Figma and build them with HTML, CSS, Bootstrap and JavaScript. I
+                also work with WordPress and Wix. For print and social campaigns, I use Photoshop,
+                Illustrator and Canva, drawing on my experience with social media management, basic SEO and
+                Meta Ads.
+              </p>
+              <div class="profile-actions">
+                <a class="btn primary" href="#experience-section"
+                  ><svg aria-hidden="true"><use href="#i-file" /></svg>My experience</a
+                >
+                <a class="textlink" href="#campaign-section">Explore my posters</a>
+              </div>
+            </div>
+          </div>
+          <dl class="profile-details">
+            <div>
+              <dt>
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M2 9 12 4 22 9 12 14 2 9ZM6 11v6q6 5 12 0v-6m4-2v7" /></svg
+                >Education
+              </dt>
+              <dd>Bachelor of Arts and a diploma in Web &amp; UI/UX Design and Development</dd>
+            </div>
+            <div>
+              <dt>
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <path d="M3 5h12M9 3v2m3 0q-1 7-9 11m2-8q1 4 7 7m1 6 4-11 4 11m-6-4h5" /></svg
+                >Languages
+              </dt>
+              <dd>English, Hindi and Marathi</dd>
+            </div>
+            <div>
+              <dt>
+                <svg aria-hidden="true" viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="9.5" />
+                  <path d="m8 16 2-6 6-2-2 6Z" /></svg
+                >Beyond work
+              </dt>
+              <dd>Travelling, reading and learning new skills</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+      <section class="wrap section" id="services-section">
+        <div class="headline">
+          <h2>What I do<span>.</span></h2>
+          <p>
+            I can help with a complete website, a single interface or the artwork for your next campaign.
+          </p>
+        </div>
+        <div class="services-grid">
+          <article class="service">
+            <div class="service-picture">
+              <img alt="" src="assets/stories/coding.webp" loading="lazy" />
+              <div class="miniature">
+                <div class="service-art dev-art" aria-hidden="true">
+                  <div class="scene-window">
+                    <i></i><span></span><svg><use href="#i-code" /></svg>
+                  </div>
+                  <div class="phone-art"><i></i><span></span></div>
+                </div>
+              </div>
+            </div>
+            <h3>Website development</h3>
+            <p>For a new business site, a campaign landing page or a redesign of an existing website.</p>
+            <ul>
+              <li>Responsive HTML, CSS and JavaScript</li>
+              <li>WordPress and Wix websites</li>
+              <li>Enquiry forms and WhatsApp links</li>
+            </ul>
+            <a class="textlink" data-service="Website development" href="#contact-section"
+              >Plan a website</a
+            >
+          </article>
+          <article class="service">
+            <div class="service-picture">
+              <img alt="" src="assets/stories/wireframes.webp" loading="lazy" />
+              <div class="miniature">
+                <div class="service-art ui-art" aria-hidden="true">
+                  <div class="swatch top"><span></span><i></i><i></i></div>
+                  <div class="swatch bottom"><i></i><i></i></div>
+                  <svg viewBox="0 0 70 70">
+                    <path d="M8 5L61 30L37 36L29 60Z" fill="#fff" stroke-width="3" stroke="#8156fa" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <h3>UI &amp; UX design</h3>
+            <p>For a site that has the right information but makes visitors work too hard to find it.</p>
+            <ul>
+              <li>Page structure and user journeys</li>
+              <li>Mobile and desktop layouts in Figma</li>
+              <li>Forms, menus and reusable components</li>
+            </ul>
+            <a class="textlink" data-service="UI &amp; UX design" href="#contact-section"
+              >Discuss a redesign</a
+            >
+          </article>
+          <article class="service">
+            <div class="service-picture">
+              <img alt="" src="assets/stories/colours.webp" loading="lazy" />
+              <div class="miniature">
+                <div class="service-art brand-art" aria-hidden="true">
+                  <div class="sheet blue"><span></span></div>
+                  <div class="sheet pink"><i></i></div>
+                  <div class="sheet peach"><b>Aa</b><span></span></div>
+                </div>
+              </div>
+            </div>
+            <h3>Graphic design</h3>
+            <p>For brands that need a consistent look in print and on screen.</p>
+            <ul>
+              <li>Brand colours, typography and layouts</li>
+              <li>Social posts and digital ad creatives</li>
+              <li>Posters, signage and exhibition graphics</li>
+            </ul>
+            <a class="textlink" data-service="Graphic design" href="#contact-section"
+              >Plan campaign artwork</a
+            >
+          </article>
+        </div>
+      </section>
+      <section id="campaign-section" class="tint" aria-labelledby="posters-title">
+        <div class="wrap section">
+          <div class="campaign-intro">
+            <div>
+              <h2 id="posters-title">Poster gallery<span>.</span></h2>
+              <p>
+                From a social post for a new website to a billboard at an exhibition, here’s how I design
+                for different audiences at Admore Promotions.
+              </p>
+            </div>
+            <a href="#contact-section" class="btn secondary" data-service="Graphic design"
+              >Discuss poster design</a
+            >
+          </div>
+          <div class="filterline poster-controls">
+            <div class="filters" id="poster-filters" role="group" aria-label="Poster categories"></div>
+            <div class="display-choice" role="group" aria-label="Poster layout">
+              <button type="button" aria-pressed="true" id="show-stage">
+                <svg><use href="#i-gallery" /></svg>3D gallery
+              </button>
+              <button type="button" aria-pressed="false" id="show-grid">
+                <svg><use href="#i-grid" /></svg>Grid
+              </button>
+            </div>
+          </div>
+          <div
+            class="print-gallery"
+            id="poster-carousel"
+            role="region"
+            aria-label="Interactive poster collection"
+            aria-roledescription="carousel"
+          >
+            <div class="print-track"></div>
+            <div class="slide-controls">
+              <button type="button" class="btn secondary" aria-label="Previous poster" id="back-art">
+                Previous
+              </button>
+              <output id="poster-status" aria-live="polite"></output>
+              <button type="button" class="btn secondary" aria-label="Next poster" id="forward-art">
+                Next
+              </button>
+            </div>
+            <div class="art-caption">
+              <div aria-live="polite" aria-atomic="true">
+                <div class="case-tag" id="poster-category"></div>
+                <h3 id="print-name"></h3>
+                <p id="print-copy"></p>
+              </div>
+              <div class="print-actions">
+                <button type="button" id="read-print" class="btn secondary">
+                  <svg><use href="#i-expand" /></svg>View poster
+                </button>
+                <button type="button" id="add-print" class="textlink">Use in my brief</button>
+              </div>
+            </div>
+          </div>
+          <output aria-live="polite" id="grid-total" hidden></output>
+          <div id="posters"></div>
+          <div class="poster-more">
+            <button
+              id="expand-posters"
+              class="btn secondary"
+              type="button"
+              aria-controls="posters"
+              aria-expanded="false"
+            >
+              Show all posters
+            </button>
+          </div>
+        </div>
+      </section>
+      <section id="stories-section">
+        <div class="wrap section">
+          <div class="headline">
+            <h2>Case studies<span>.</span></h2>
+            <p>
+              Four websites, each with a different goal. See how guests choose a room, patients explore a
+              clinic, homeowners compare steelwork and brands book ad space.
+            </p>
+          </div>
+          <article class="story split-story first-story" id="resort-story">
+            <div class="story-gallery" data-photos="resort"></div>
+            <div class="narrative">
+              <div class="case-tag">Hospitality &nbsp; / &nbsp; Lonavala</div>
+              <h3>Kunash Resort<span>.</span></h3>
+              <p class="question">How do guests go from admiring the view to choosing a room?</p>
+              <p>
+                I used wide photographs to introduce the resort, then brought the room options into a
+                consistent layout so guests could compare a Junior Suite, Executive Suite and Super Deluxe
+                room.
+              </p>
+              <p>
+                I designed the layouts in Figma and prepared the visuals in Photoshop and Illustrator. I
+                then built the responsive pages in Bootstrap, with clear routes to room information and the
+                booking form.
+              </p>
+              <div class="story-tools">
+                <span>Design and front-end development</span
+                ><a href="https://kunashmedia.github.io/altaf/" class="textlink">Visit resort website</a>
+              </div>
+            </div>
+          </article>
+          <article class="story split-story reverse-story" id="clinic-story">
+            <div class="story-gallery" data-photos="clinic"></div>
+            <div class="narrative">
+              <div class="case-tag">Healthcare &nbsp; / &nbsp; WordPress</div>
+              <h3>Asclepion<span>.</span></h3>
+              <p class="question">What would a first visit to a Unani clinic feel like?</p>
+              <p>
+                For a patient unfamiliar with Unani medicine, a list of therapy names can raise more
+                questions than it answers. I organised the website around what a visitor needs to know
+                before a consultation.
+              </p>
+              <p>
+                The opening image introduces the setting. The next sections explain the services and walk
+                through a consultation. From there, visitors can read about a particular therapy or contact
+                the clinic.
+              </p>
+              <div class="story-tools">
+                <span>Website design and development</span
+                ><a href="https://asclepions.com/" class="textlink">Visit clinic website</a>
+              </div>
+            </div>
+          </article>
+          <article class="story split-story" id="udaan-story">
+            <div class="story-gallery" data-photos="udaan"></div>
+            <div class="narrative">
+              <div class="case-tag">Engineering &nbsp; / &nbsp; Hyderabad</div>
+              <h3>Udaan Engineering<span>.</span></h3>
+              <p class="question">
+                How do you ask for a quote when you know the look you want but don’t know the technical
+                name?
+              </p>
+              <p>
+                For Udaan, I brought the project photos and service descriptions together. A homeowner can
+                recognise a gate or balcony railing, while a commercial client can look for a canopy or
+                steel structure.
+              </p>
+              <p>
+                I gave the gallery and quote request clear places in the navigation. A customer can pick a
+                reference photo, then describe the size and location of their own project.
+              </p>
+              <div class="story-tools">
+                <span>Hostinger Website Builder</span
+                ><a href="https://udaaneng.com/" class="textlink">Visit Udaan website</a>
+              </div>
+            </div>
+          </article>
+          <article id="numaish-story" class="story feature-story">
+            <div class="night-scene">
+              <img
+                loading="lazy"
+                src="assets/stories/plaza.webp"
+                alt="Crowds beneath strings of lights at the Hyderabad exhibition grounds"
+                width="1280"
+                height="720"
+              />
+              <div>
+                <p>Exhibition advertising &nbsp; / &nbsp; Hyderabad</p>
+                <h3>NUMAISH 2027</h3>
+              </div>
+            </div>
+            <div class="story-text">
+              <div>
+                <h4>Choosing an ad placement</h4>
+                <p>
+                  A brand can advertise at the entrance, along a walkway or on a screen. The campaign site I
+                  built for Admore Promotions helps clients picture those options before they enquire.
+                </p>
+              </div>
+              <div>
+                <h4>Designing the first screen</h4>
+                <p>
+                  I put the exhibition dates and enquiry form near the top. A returning client can get in
+                  touch immediately, while someone new to Numaish can scroll through the venue photos and
+                  compare formats.
+                </p>
+              </div>
+              <div>
+                <h4>From gallery to enquiry</h4>
+                <p>
+                  The form asks about the brand, placement and budget. Those details give the team a
+                  starting point for the first conversation.
+                </p>
+              </div>
+            </div>
+            <div class="story-tools">
+              <span>Front-end development &nbsp; · &nbsp; HTML, CSS, JavaScript</span
+              ><a class="textlink" href="https://numaish2027.admorepromo.com/">Visit campaign website</a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="project-section" class="tint">
+        <div class="wrap section">
+          <div class="section-top">
+            <h2>Project gallery<span>.</span></h2>
+            <label class="search"
+              ><svg><use href="#i-search" /></svg
+              ><input
+                type="search"
+                id="search"
+                autocomplete="off"
+                aria-label="Search projects by name, industry or tool"
+                placeholder="Search projects"
+            /></label>
+          </div>
+          <div class="filterline">
+            <div class="filters" role="group" aria-label="Project types"></div>
+            <output id="count" aria-live="polite"></output>
+          </div>
+          <div id="gallery"></div>
+          <div id="empty" hidden>
+            <h3>No matching projects</h3>
+            <p>Try a different service, name or industry.</p>
+            <button class="btn secondary" id="reset">Clear filters</button>
+          </div>
+          <div class="more">
+            <button
+              type="button"
+              class="btn secondary"
+              id="showmore"
+              aria-expanded="true"
+              aria-controls="gallery"
+            >
+              Show fewer projects</button
+            ><a class="textlink" href="https://www.behance.net/shaikhaltaf123/">More on Behance</a
+            ><a class="textlink" href="https://github.com/altaf-143">GitHub profile</a>
+          </div>
+        </div>
+      </section>
+      <section class="wrap section" id="skills-section">
+        <h2>Skills &amp; tools<span>.</span></h2>
+        <div class="skill-blocks">
+          <article>
+            <h3>Front-end development</h3>
+            <p>I build responsive sites with custom code, WordPress and Wix.</p>
+            <div class="skill-set" data-group="0"></div>
+          </article>
+          <article>
+            <h3>Design &amp; marketing</h3>
+            <p>I design interfaces, brand assets and artwork for digital campaigns.</p>
+            <div class="skill-set" data-group="1"></div>
+          </article>
+        </div>
+      </section>
+      <section id="resume-section" class="tint">
+        <div class="wrap section resume">
+          <div>
+            <h2>Résumé<span>.</span></h2>
+            <p>My work spans web development, UI/UX and graphic design for agencies and in-house teams.</p>
+            <a
+              class="btn secondary"
+              href="https://drive.google.com/file/d/1YUbiKHCS5UhWnMrBflpBRpIKgTEni681/view?usp=sharing"
+              id="cv"
+              ><svg><use href="#i-file" /></svg>Open full CV</a
+            >
+          </div>
+          <div class="history">
+            <div class="tabs" role="group" aria-label="Career history">
+              <button class="tab" aria-pressed="true" id="experience-section">Experience</button
+              ><button class="tab" aria-pressed="false" id="education-section">Education</button>
+            </div>
+            <div class="timeline" id="jobs">
+              <article>
+                <small>Oct 2024 – Present</small>
+                <h3>Admore Promotions (OPC) Pvt. Ltd.</h3>
+                <strong>Senior Front-End Developer &amp; Graphic Designer</strong>
+                <p>
+                  I build agency websites and exhibition campaign pages, including the NUMAISH 2027 site. I
+                  also prepare social media graphics and print layouts using Photoshop, Illustrator and
+                  Canva.
+                </p>
+              </article>
+              <article>
+                <small>Apr 2024 – Sep 2024</small>
+                <h3>Tridhatri Infra Pvt. Ltd.</h3>
+                <strong>Front-End Developer &amp; Graphic Designer · Madhapur</strong>
+                <p>
+                  I worked with real estate clients to turn project information into websites, landing pages
+                  and printed sales brochures. I adapted the layouts and promotional artwork for residential
+                  and commercial projects.
+                </p>
+              </article>
+              <article>
+                <small>Oct 2022 – Mar 2024</small>
+                <h3>Kunash Media Solutions</h3>
+                <strong>Front-End Developer &amp; Graphic Designer · Pune</strong>
+                <p>
+                  I built responsive pages in HTML, CSS, Bootstrap and JavaScript. Working on both interface
+                  layouts and campaign banners taught me to translate a design into reusable page elements.
+                </p>
+              </article>
+            </div>
+            <div class="timeline" id="school" hidden>
+              <article>
+                <small>2018 – 2021</small>
+                <h3>Bachelor of Arts</h3>
+                <strong>Swami Ramanand Teerth Marathwada University</strong>
+                <p>Nanded, Maharashtra · First class with distinction</p>
+              </article>
+              <article>
+                <small>2017 – 2018</small>
+                <h3>Higher Secondary School</h3>
+                <strong>Sau Anusayadevi Sonkawde Junior College</strong>
+                <p>Walandi, Deoni, Latur, Maharashtra · First class</p>
+              </article>
+              <article>
+                <small>Professional training</small>
+                <h3>Diploma in Web &amp; UI/UX Design and Development</h3>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="process-section" class="wrap section">
+        <div class="workflow">
+          <div class="method-title">
+            <h2>How I work<span>.</span></h2>
+            <p>Here’s how I approach a new website, using a clinic as an example.</p>
+            <div class="build" aria-hidden="true">
+              <div class="pile">
+                <div class="plane plane-bottom">
+                  <svg><use href="#i-code" /></svg>
+                </div>
+                <div class="plane plane-middle"><i></i><span></span></div>
+                <div class="plane plane-top">
+                  <div class="mini-nav"><b></b><i></i><i></i><i></i></div>
+                  <div class="mini-content">
+                    <div><b>Asclepion</b><i></i><i></i><em>Consultation</em></div>
+                    <img src="assets/stories/consultation.webp" loading="lazy" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="method-steps">
+            <article>
+              <div class="method-icon">
+                <svg><use href="#i-chat" /></svg>
+              </div>
+              <div>
+                <h3>Start with a visitor’s question</h3>
+                <p>
+                  Before I draw a page, I ask who will use it and what they’re trying to do. For a clinic,
+                  that might mean finding the right doctor, checking the address or booking a consultation.
+                </p>
+                <strong>What we agree on</strong>
+                <p>The main audience, priority pages and the action each page should support.</p>
+              </div>
+            </article>
+            <article>
+              <div class="method-icon">
+                <svg><use href="#i-grid" /></svg>
+              </div>
+              <div>
+                <h3>Sketch the important screens</h3>
+                <p>
+                  I map the navigation and draft the key layouts in Figma. On a phone, I check how far
+                  someone needs to scroll to find a service or reach the clinic.
+                </p>
+                <strong>What you review</strong>
+                <p>The page structure, type, colours and mobile layout before development begins.</p>
+              </div>
+            </article>
+            <article>
+              <div class="method-icon">
+                <svg><use href="#i-code" /></svg>
+              </div>
+              <div>
+                <h3>Build with real content</h3>
+                <p>
+                  I work with the actual photos, headings and contact details. A long doctor’s name or a
+                  list of opening hours can change a layout more than a placeholder suggests.
+                </p>
+                <strong>What you can try</strong>
+                <p>A working page with menus, service links and an enquiry form.</p>
+              </div>
+            </article>
+            <article>
+              <div class="method-icon">
+                <svg><use href="#i-check" /></svg>
+              </div>
+              <div>
+                <h3>Check the journey before launch</h3>
+                <p>
+                  I test the steps a visitor would take, from the homepage to the contact details. That
+                  includes reviewing the site at different widths and checking where each call, email and
+                  WhatsApp link leads.
+                </p>
+                <strong>What we check together</strong>
+                <p>The final content, contact routes and how future updates will be handled.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="faq-section" class="tint">
+        <div class="wrap section faq">
+          <div>
+            <h2>Before we start<span>.</span></h2>
+            <p>Common questions about commissioning a website or design project.</p>
+            <button type="button" class="btn secondary" id="open-guide">
+              <svg><use href="#i-robot" /></svg>Ask my assistant
+            </button>
+          </div>
+          <div class="questions">
+            <details open>
+              <summary>What should I send for a quote?</summary>
+              <p>
+                Tell me what your business does, what you want visitors to do, and which pages or designs
+                you need. Include an existing website or a reference you like, plus any launch date or
+                budget range you have in mind.
+              </p>
+            </details>
+            <details>
+              <summary>Can you redesign an existing website?</summary>
+              <p>
+                Yes. Share the current link and what feels difficult for your visitors. We can decide which
+                pages to keep, where to simplify navigation and whether a visual refresh will be enough.
+              </p>
+            </details>
+            <details>
+              <summary>Should I choose WordPress or a custom website?</summary>
+              <p>
+                WordPress is useful if your team wants to update services or publish articles regularly. For
+                a campaign with a fixed set of pages and a specific visual treatment, I’d also consider a
+                custom front end. How often you edit the site is a good place to start.
+              </p>
+            </details>
+            <details>
+              <summary>Can you design the campaign artwork too?</summary>
+              <p>
+                Yes. I can adapt a visual direction for web banners, social posts, brochures, standees and
+                signage. Share the final sizes and any printer specifications so I can plan for each format.
+              </p>
+            </details>
+            <details>
+              <summary>How do you decide the price and timeline?</summary>
+              <p>
+                I look at the number of distinct layouts, the content available, the functions you need and
+                any print or campaign formats. A deadline for an event is especially useful to know up
+                front. I confirm the quote and schedule once we agree on the scope.
+              </p>
+            </details>
+            <details>
+              <summary>Can we work together remotely?</summary>
+              <p>
+                I’m based in Hyderabad. You can send a brief by WhatsApp or email and share design
+                references there. I speak English, Hindi and Marathi.
+              </p>
+            </details>
+            <details>
+              <summary>Will I be able to update the website myself?</summary>
+              <p>
+                We can plan for that from the beginning. Tell me whether you need to change prices, add
+                projects, update staff profiles or publish news. That helps me recommend an editor or a
+                simpler setup for occasional updates.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section id="contact-section" class="wrap section contact">
+        <div>
+          <h2>Let’s talk<span>.</span></h2>
+          <p>
+            Tell me what you need and when you need it. You can review your brief before opening WhatsApp or
+            email.
+          </p>
+          <div class="lines">
+            <div>
+              <svg><use href="#i-mail" /></svg
+              ><a href="mailto:altafshaikh62083@gmail.com">altafshaikh62083@gmail.com</a
+              ><button type="button" class="iconbtn" id="copy" title="Copy email" aria-label="Copy email">
+                <svg><use href="#i-copy" /></svg>
+              </button>
+            </div>
+            <div>
+              <svg><use href="#i-phone" /></svg><a href="tel:+918928982312">+91 89289 82312</a>
+            </div>
+            <div>
+              <svg><use href="#i-pin" /></svg>Hyderabad, India
+            </div>
+          </div>
+          <output aria-live="polite" id="copied"></output>
+          <a
+            id="enquiry"
+            class="textlink"
+            href="https://docs.google.com/forms/d/e/1FAIpQLSdmlPkmmng0NkXH9b_am8Q5eR6-dl8A6OxrBvm8RxG9y2RVFw/viewform?usp=pp_url"
+            >Enquire via Google Forms</a
+          >
+        </div>
+        <form id="contact" class="panel">
+          <h3>Start a project</h3>
+          <div id="references" aria-label="Selected examples" tabindex="-1" hidden>
+            <strong>Portfolio references</strong>
+            <ul id="reference-list"></ul>
+            <p>
+              Choose more from <a href="#campaign-section">posters</a> or
+              <a href="#project-section">websites</a>.
+            </p>
+          </div>
+          <fieldset id="service-options">
+            <legend>What are you planning?</legend>
+            <label
+              ><input type="checkbox" name="work" value="Website development" /><span
+                >Website development</span
+              ></label
+            >
+            <label
+              ><input type="checkbox" name="work" value="UI &amp; UX design" /><span
+                >UI &amp; UX design</span
+              ></label
+            >
+            <label
+              ><input type="checkbox" name="work" value="Graphic design" /><span
+                >Graphic design</span
+              ></label
+            >
+            <label><input type="checkbox" name="work" value="Web app" /><span>Web app</span></label>
+          </fieldset>
+          <label
+            >Your name<input name="client" required maxlength="70" autocomplete="name" placeholder="Name"
+          /></label>
+          <label
+            >Project details<textarea
+              name="message"
+              required
+              maxlength="850"
+              rows="4"
+              placeholder="What should visitors be able to do? Include any reference links."
+            ></textarea>
+          </label>
+          <div class="timing">
+            <label
+              >Target date <span>(optional)</span
+              ><input name="timing" maxlength="65" placeholder="e.g. Mid-January" /></label
+            ><label
+              >Budget <span>(optional)</span
+              ><input name="budget" maxlength="60" placeholder="Your range in ₹"
+            /></label>
+          </div>
+          <button type="submit" class="btn primary">
+            <svg><use href="#i-file" /></svg>Review my brief
+          </button>
+          <small>Choose WhatsApp or email after reviewing.</small>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="footer-links">
+          <a class="brand" href="#home-section"
+            ><img src="assets/monogram.svg" width="50" height="31" alt="" />Altaf Shaikh</a
+          >
+          <div id="profiles"></div>
+        </div>
+        <div class="sitemap" aria-label="Portfolio sections">
+          <a href="#about-section">About me</a><a href="#services-section">Services</a
+          ><a href="#campaign-section">Posters</a> <a href="#stories-section">Case studies</a
+          ><a href="#project-section">All projects</a><a href="#skills-section">Skills</a
+          ><a href="#resume-section">Résumé</a> <a href="#process-section">How I work</a
+          ><a href="#faq-section">FAQs</a><a href="#contact-section">Contact</a>
+        </div>
+        <div class="foot">
+          <span>© <span id="year">2026</span> Altaf Shaikh</span
+          ><button id="motion" aria-pressed="true">
+            <svg><use href="#i-motion" /></svg><span>Pause motion</span></button
+          ><a href="#home-section">Back to top</a>
+        </div>
+      </div>
+    </footer>
+    <div class="floaters">
+      <a
+        class="float-wa"
+        aria-label="Message Altaf on WhatsApp"
+        title="WhatsApp"
+        href="https://wa.me/918928982312?text=Hi%20Altaf%2C%20I%27d%20like%20to%20discuss%20a%20project."
+        ><img src="assets/icons/whatsapp.svg" alt=""
+      /></a>
+      <button
+        type="button"
+        class="float-chat"
+        aria-controls="assistant"
+        aria-label="Open portfolio assistant"
+        title="Ask me about Altaf"
+        aria-expanded="false"
+      >
+        <svg><use href="#i-robot" /></svg>
+      </button>
+    </div>
+    <aside id="assistant" aria-label="Portfolio assistant" hidden>
+      <div class="chat-top">
+        <span class="bot-icon"
+          ><svg><use href="#i-robot" /></svg
+        ></span>
+        <div><b>Altaf’s assistant</b><small>Portfolio &amp; project enquiries</small></div>
+        <button id="restart" title="Start a new chat" aria-label="Start a new chat">Reset</button
+        ><button type="button" id="closebot" class="iconbtn" aria-label="Close assistant">
+          <svg><use href="#i-close" /></svg>
+        </button>
+      </div>
+      <div id="messages" role="log" aria-live="polite" aria-relevant="additions"></div>
+      <div id="suggestions"></div>
+      <form id="chat-form">
+        <input
+          required
+          maxlength="500"
+          id="question"
+          aria-label="Ask the assistant"
+          placeholder="Ask about Altaf…"
+          autocomplete="off"
+        /><button aria-label="Send message" type="submit">
+          <svg><use href="#i-send" /></svg>
+        </button>
+      </form>
+    </aside>
+    <dialog id="viewer" aria-labelledby="project-title">
+      <div class="detail-nav">
+        <span id="index"></span
+        ><button type="button" class="iconbtn" id="close-project" aria-label="Close project">
+          <svg><use href="#i-close" /></svg>
+        </button>
+      </div>
+      <div id="artwork"></div>
+      <div class="detail">
+        <small id="sector"></small>
+        <h2 id="project-title"></h2>
+        <p id="description"></p>
+        <div id="project-depth"></div>
+        <div id="stack"></div>
+        <a id="read-story" class="textlink" hidden>Read case study</a>
+        <div class="actions">
+          <button type="button" class="btn primary" id="project-reference">Use in my brief</button
+          ><a class="btn secondary" id="visit">Visit project</a
+          ><a class="textlink" id="discuss"
+            ><img class="wa-icon" alt="" src="assets/icons/whatsapp.svg" />Discuss similar work</a
+          >
+        </div>
+      </div>
+      <div class="detail-nav">
+        <button id="prev">Previous project</button><button id="next">Next project</button>
+      </div>
+    </dialog>
+    <dialog id="poster-view" aria-labelledby="poster-title">
+      <div class="detail-nav">
+        <strong id="poster-title"></strong><output id="poster-count" aria-live="polite"></output
+        ><a
+          id="poster-zoom"
+          class="iconbtn"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="Open full size"
+          ><svg aria-hidden="true"><use href="#i-expand" /></svg></a
+        ><button type="button" class="iconbtn" data-close aria-label="Close artwork">
+          <svg><use href="#i-close" /></svg>
+        </button>
+      </div>
+      <img id="poster-image" alt="" />
+      <div class="detail-nav">
+        <button type="button" id="poster-prev">Previous</button
+        ><button id="poster-reference" type="button" class="textlink">Use in my brief</button
+        ><button type="button" id="poster-next">Next</button>
+      </div>
+    </dialog>
+    <dialog id="brief" aria-labelledby="brief-title">
+      <div class="detail-nav">
+        <h3 id="brief-title">Review your brief</h3>
+        <button class="iconbtn" data-close type="button" aria-label="Close draft">
+          <svg><use href="#i-close" /></svg>
+        </button>
+      </div>
+      <div class="brief-body">
+        <div id="brief-content"></div>
+        <p>Choose an app to finish sending this to Altaf.</p>
+        <div class="actions">
+          <a id="brief-wa" class="btn primary"
+            ><img class="wa-icon" src="assets/icons/whatsapp.svg" alt="" />WhatsApp</a
+          ><a class="btn secondary" id="brief-email"
+            ><svg><use href="#i-mail" /></svg>Email</a
+          ><button data-close type="button" class="textlink">Edit brief</button>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>
